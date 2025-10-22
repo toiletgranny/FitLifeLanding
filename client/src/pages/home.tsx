@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Activity, Users, Brain, Zap, Trophy, Target, Star, CheckCircle } from "lucide-react";
 import { SiApple, SiGoogleplay } from "react-icons/si";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { WaitlistForm } from "@/components/waitlist-form";
 import heroBackground from "@assets/generated_images/Dark_energetic_fitness_hero_background_e346fde4.png";
 import appMockup from "@assets/generated_images/FitLovers_app_interface_mockup_d4d835dd.png";
 import friendsCelebrating from "@assets/generated_images/Friends_celebrating_fitness_achievements_051dfe79.png";
@@ -83,23 +84,13 @@ export default function Home() {
             gamified challenges, and a community that pushes you further.
           </p>
           
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-            <Button 
-              size="lg" 
-              className="text-lg h-14 px-8 min-w-[200px]"
-              data-testid="button-get-started"
-            >
-              Get Started Free
-            </Button>
-            <Button 
-              variant="outline" 
-              size="lg" 
-              className="text-lg h-14 px-8 min-w-[200px] backdrop-blur-md bg-background/20"
-              data-testid="button-watch-demo"
-            >
-              Watch Demo
-            </Button>
+          <div className="mb-12 max-w-md mx-auto">
+            <WaitlistForm variant="hero" />
           </div>
+          
+          <p className="text-sm text-muted-foreground mb-8">
+            Join the waitlist for early access and exclusive launch rewards
+          </p>
           
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Button 
@@ -461,22 +452,8 @@ export default function Home() {
                 Download FitLovers now and get your first week free.
               </p>
               
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
-                <Button 
-                  size="lg" 
-                  className="text-lg h-14 px-8 min-w-[200px]"
-                  data-testid="button-cta-download"
-                >
-                  Download Now
-                </Button>
-                <Button 
-                  variant="outline" 
-                  size="lg" 
-                  className="text-lg h-14 px-8 min-w-[200px]"
-                  data-testid="button-cta-learn-more"
-                >
-                  Learn More
-                </Button>
+              <div className="mb-8 max-w-md mx-auto">
+                <WaitlistForm variant="inline" />
               </div>
 
               <div className="flex flex-wrap items-center justify-center gap-4">
